@@ -90,7 +90,7 @@ const Header = () => {
 
           {/* TAGLINE */}
           <p className="mt-3 text-base text-gray-600 text-center lg:text-right">
-            RS
+            Best In Class Nesting Software for Furnishings
           </p>
 
         </div>

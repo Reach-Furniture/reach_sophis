@@ -11,9 +11,9 @@ const Benefits: React.FC = () => {
       <HeroSection />
 
       <div className="bg-gray-200 m-4 py-12 px-4 sm:py-16 sm:px-6 lg:px-8">
-        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-center text-024959">
+        <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-center text-024959">
           Benefits of REACH Sophis
-        </h1>
+        </h2>
       </div>
 
       <BenefitLinks />
